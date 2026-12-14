@@ -25,7 +25,7 @@
   --title-font-size: 48px;
   --date-font-size: 31px;
   --heading-font-size: 20px;
-  --display-columns: minmax(0, 4.5fr) minmax(0, 15fr) minmax(0, 11fr) minmax(0, 11fr) minmax(0, 8.5fr) minmax(0, 27fr) minmax(0, 24fr);
+  --display-columns: minmax(0, 4.5fr) minmax(0, 22fr) minmax(0, 11fr) minmax(0, 11fr) minmax(0, 8.5fr) minmax(0, 27fr) minmax(0, 17fr);
 
   position: fixed;
   inset: 0;
@@ -177,7 +177,7 @@
 
 .thaco-display-row {
   display: grid;
-  /* Tối ưu tỉ lệ 7 cột: tăng cột Nội Dung lên 27fr và Tư Vấn lên 24fr để chứa trọn vẹn văn bản */
+  /* Tối ưu tỉ lệ 7 cột: cột Khách Hàng 22fr, Nội Dung 27fr và Tư Vấn Dịch Vụ 17fr */
   grid-template-columns: var(--display-columns);
   border-bottom: 1px solid #fff;
   overflow: hidden;
@@ -353,7 +353,7 @@
 
   /* Bảng vừa vặn 100% chiều rộng, không tràn ngang và không đè chữ */
   .thaco-display-row {
-    grid-template-columns: minmax(36px, 4fr) minmax(95px, 15fr) minmax(80px, 11fr) minmax(80px, 11fr) minmax(58px, 8.5fr) minmax(130px, 28fr) minmax(120px, 24fr);
+    grid-template-columns: minmax(36px, 4fr) minmax(130px, 22fr) minmax(80px, 11fr) minmax(80px, 11fr) minmax(58px, 8.5fr) minmax(130px, 28fr) minmax(90px, 17fr);
     width: 100%;
     overflow: hidden;
   }
@@ -383,7 +383,7 @@
   }
 
   .thaco-display-row {
-    grid-template-columns: minmax(30px, 3.5fr) minmax(85px, 15fr) minmax(70px, 11fr) minmax(70px, 11fr) minmax(52px, 8fr) minmax(110px, 24fr) minmax(105px, 27.5fr);
+    grid-template-columns: minmax(30px, 3.5fr) minmax(115px, 23fr) minmax(70px, 11fr) minmax(70px, 11fr) minmax(52px, 8fr) minmax(110px, 24fr) minmax(80px, 19.5fr);
     width: 100%;
     overflow: hidden;
   }
@@ -425,7 +425,7 @@
   .thaco-display-row {
     min-width: 660px;
     /* Đảm bảo cuộn ngang mượt mà với đầy đủ không gian cho 7 cột */
-    grid-template-columns: 36px 120px 90px 90px 65px 145px 144px;
+    grid-template-columns: 36px 160px 90px 90px 65px 145px 104px;
     overflow: hidden;
   }
 
@@ -474,7 +474,7 @@
 /* Keep the arrow's vertical tail on the exact same grid boundary as the table. */
 @media (max-width: 1200px) {
   .thaco-display-head {
-    grid-template-columns: minmax(36px, 4fr) minmax(95px, 15fr) minmax(80px, 11fr) minmax(80px, 11fr) minmax(58px, 8.5fr) minmax(130px, 28fr) minmax(120px, 24fr);
+    grid-template-columns: minmax(36px, 4fr) minmax(130px, 22fr) minmax(80px, 11fr) minmax(80px, 11fr) minmax(58px, 8.5fr) minmax(130px, 28fr) minmax(90px, 17fr);
     height: 13vh;
     min-height: 70px;
     padding: 0;
@@ -485,13 +485,13 @@
 
 @media (max-width: 768px) {
   .thaco-display-head {
-    grid-template-columns: minmax(30px, 3.5fr) minmax(85px, 15fr) minmax(70px, 11fr) minmax(70px, 11fr) minmax(52px, 8fr) minmax(110px, 24fr) minmax(105px, 27.5fr);
+    grid-template-columns: minmax(30px, 3.5fr) minmax(115px, 23fr) minmax(70px, 11fr) minmax(70px, 11fr) minmax(52px, 8fr) minmax(110px, 24fr) minmax(80px, 19.5fr);
   }
 }
 
 @media (max-width: 580px) {
   .thaco-display-head {
-    grid-template-columns: 36px 120px 90px 90px 65px 145px 144px;
+    grid-template-columns: 36px 160px 90px 90px 65px 145px 104px;
     min-width: 660px;
   }
 }
